@@ -1,0 +1,6 @@
+{
+  "name": "No Pay, No way · 我工资呢？",
+  "description": "办公桌手账风与美漫波普风反差小游戏：经历开场余额暴击、HR通话、随机剧本推理、办公室追击与重拳出击。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
